@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order a Cake | Golden Dough Cakes</title>
+  <meta name="description" content="Place a custom cake inquiry with Golden Dough Cakes. Learn our lead times, pickup hours, and delivery options.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Golden Dough Cakes home">
+        <img class="brand-logo" src="images/logo.png" alt="Golden Dough Cakes">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="cakes.html">Our Cakes</a>
+        <a href="order.html" class="active">Order</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery &amp; Reviews</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <a class="header-cta" href="order.html">Order a Cake</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Order</p>
+        <p class="eyebrow">Custom inquiries</p>
+        <h1>Order your dream cake</h1>
+        <p>Tell us what you have in mind. We'll reply with availability, a quote, and everything you need to know.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-heading"><p class="eyebrow">Before you order</p><h2>The details</h2></div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">◷</div>
+              <h3>Lead times</h3>
+              <p>Please place your order at least 3–5 days before your event for standard cakes. Larger or tiered cakes need 7–14 days' notice. Rush orders may be possible — just ask.</p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">▣</div>
+              <h3>Pickup</h3>
+              <p>Collect your cake from us between <strong>8am and 5pm</strong> on your chosen day. We'll confirm the exact time with you.</p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">◈</div>
+              <h3>Delivery</h3>
+              <p>We deliver within the local area between <strong>8am and 5pm</strong>. Delivery fees depend on distance. Let us know your event address and time.</p>
+            </div>
+            <div class="hours-highlight"><h3>Need it sooner?</h3><p>Reach us on WhatsApp at <a href="https://wa.me/254713031771" style="color:#f0d9a8;font-weight:600;">0713 031771</a> and we'll do our best to help.</p></div>
+          </div>
+
+          <div class="form-card">
+            <h2 style="margin-bottom:0.5rem;">Custom cake inquiry</h2>
+            <p style="font-size:0.9rem;margin-bottom:1.75rem;">Fill in the details below. Submitting opens WhatsApp with your message ready to send.</p>
+            <form id="inquiry-form">
+              <div class="form-grid">
+                <div class="field"><label for="name">Your name *</label><input id="name" name="name" type="text" placeholder="e.g. Jane Wanjiku" required></div>
+                <div class="field"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" placeholder="e.g. 07xx xxx xxx" required></div>
+                <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+                <div class="field"><label for="date">Event date *</label><input id="date" name="date" type="date" required></div>
+                <div class="field"><label for="flavor">Preferred flavor</label><select id="flavor" name="flavor"><option value="">Choose a flavor</option><option>Vanilla Bean Dream</option><option>Chocolate Indulgence</option><option>Red Velvet Classic</option><option>Lemon &amp; Blueberry</option><option>Carrot &amp; Walnut</option><option>Cookies &amp; Cream</option><option>Not sure yet</option></select></div>
+                <div class="field"><label for="size">Cake size / servings</label><select id="size" name="size"><option value="">Choose a size</option><option>6 inch (8–10 servings)</option><option>8 inch (14–18 servings)</option><option>10 inch (24–30 servings)</option><option>12 inch (40–45 servings)</option><option>Tiered / custom</option></select></div>
+                <div class="field"><label for="method">Delivery or pickup *</label><select id="method" name="method" required><option value="Pickup">Pickup (8am – 5pm)</option><option value="Delivery">Delivery (8am – 5pm)</option></select></div>
+                <div class="field"><label for="location">Pickup / delivery location</label><input id="location" name="location" type="text" placeholder="Area or address"></div>
+                <div class="field full"><label for="details">Tell us about your cake *</label><textarea id="details" name="details" placeholder="Theme, colors, message, toppers, anything we should know..." required></textarea></div>
+              </div>
+              <p class="form-note" style="margin:1.25rem 0;">By submitting you agree to our <a href="faq.html" style="color:var(--gold-dark);font-weight:600;">deposit and cancellation policy</a>.</p>
+              <button class="btn btn-primary" type="submit">Send inquiry on WhatsApp</button>
+              <p class="form-note" id="form-status" role="status" style="margin-top:1rem;"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="step-grid">
+          <div class="step"><div class="step-num">1</div><h3>Send an inquiry</h3><p>Share your date, size, and ideas using the form.</p></div>
+          <div class="step"><div class="step-num">2</div><h3>Get your quote</h3><p>We'll confirm price and availability, usually within a day.</p></div>
+          <div class="step"><div class="step-num">3</div><h3>Pay a deposit</h3><p>A deposit secures your date and design.</p></div>
+          <div class="step"><div class="step-num">4</div><h3>Collect or receive</h3><p>Pickup or delivery between 8am and 5pm.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Payment</p>
+          <h2>Pay your deposit</h2>
+          <p>Once we've confirmed your quote, use the details below to send your deposit. Your date and design are secured when payment is confirmed.</p>
+        </div>
+        <div class="payment-card">
+          <img src="images/payment-method.jpg" alt="Golden Dough Cakes payment details" loading="lazy">
+          <p class="payment-note">After paying, send the confirmation to us on WhatsApp at <a href="https://wa.me/254713031771">0713 031771</a> so we can confirm your order.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about"><a class="brand brand-footer" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Golden Dough Cakes"></a><p>Handcrafted cakes for life's sweetest moments. Made with love, baked fresh, shared joyfully.</p></div>
+      <div><h4>Explore</h4><ul class="footer-links"><li><a href="cakes.html">Our Cakes</a></li><li><a href="order.html">Order a Cake</a></li><li><a href="gallery.html">Gallery &amp; Reviews</a></li><li><a href="faq.html">FAQ &amp; Policies</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul class="footer-links"><li><a href="mailto:goldendoughcakes@gmail.com">goldendoughcakes@gmail.com</a></li><li><a href="https://wa.me/254713031771">0713 031771 (WhatsApp)</a></li><li>Open daily 8am – 5pm</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>&copy; <span id="year">2026</span> Golden Dough Cakes. All rights reserved.</span><span>Made with love &amp; buttercream.</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

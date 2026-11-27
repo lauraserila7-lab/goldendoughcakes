@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Golden Dough Cakes</title>
+  <meta name="description" content="Contact Golden Dough Cakes by Gmail or WhatsApp. Open daily 8am – 5pm for orders, questions, and custom cake requests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Golden Dough Cakes home">
+        <img class="brand-logo" src="images/logo.png" alt="Golden Dough Cakes">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="cakes.html">Our Cakes</a>
+        <a href="order.html">Order</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="gallery.html">Gallery &amp; Reviews</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <a class="header-cta" href="order.html">Order a Cake</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+        <p class="eyebrow">Say hello</p>
+        <h1>Contact us</h1>
+        <p>Have a question or ready to order? Reach out and we'll get back to you as soon as we can.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">✉</div>
+            <h3>Email</h3>
+            <p>For inquiries, quotes, and questions:</p>
+            <p><a href="mailto:goldendoughcakes@gmail.com">goldendoughcakes@gmail.com</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">◈</div>
+            <h3>WhatsApp</h3>
+            <p>Chat with us for quick replies and order updates:</p>
+            <p><a href="https://wa.me/254713031771">0713 031771</a></p>
+          </div>
+          <div class="hours-highlight">
+            <h3>Opening hours</h3>
+            <p>Open daily from 8am to 5pm. Pickups and deliveries are arranged within these hours.</p>
+          </div>
+        </div>
+        <div class="form-card">
+          <h2 style="margin-bottom:0.5rem;">Send us a message</h2>
+          <p style="font-size:0.9rem;margin-bottom:1.75rem;">Prefer email? Send a note and we'll reply by Gmail.</p>
+          <form id="contact-form" action="mailto:goldendoughcakes@gmail.com" method="post" enctype="text/plain">
+            <div class="form-grid">
+              <div class="field"><label for="c-name">Your name *</label><input id="c-name" name="name" type="text" required></div>
+              <div class="field"><label for="c-email">Email address *</label><input id="c-email" name="email" type="email" required></div>
+              <div class="field full"><label for="c-subject">Subject</label><input id="c-subject" name="subject" type="text" placeholder="e.g. Question about a birthday cake"></div>
+              <div class="field full"><label for="c-message">Message *</label><textarea id="c-message" name="message" required></textarea></div>
+            </div>
+            <button class="btn btn-primary" type="submit" style="margin-top:1.25rem;">Open email app</button>
+            <p class="form-note" style="margin-top:1rem;">Or message us directly on <a href="https://wa.me/254713031771" style="color:var(--gold-dark);font-weight:600;">WhatsApp</a> for a faster reply.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about"><a class="brand brand-footer" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Golden Dough Cakes"></a><p>Handcrafted cakes for life's sweetest moments. Made with love, baked fresh, shared joyfully.</p></div>
+      <div><h4>Explore</h4><ul class="footer-links"><li><a href="cakes.html">Our Cakes</a></li><li><a href="order.html">Order a Cake</a></li><li><a href="gallery.html">Gallery &amp; Reviews</a></li><li><a href="faq.html">FAQ &amp; Policies</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul class="footer-links"><li><a href="mailto:goldendoughcakes@gmail.com">goldendoughcakes@gmail.com</a></li><li><a href="https://wa.me/254713031771">0713 031771 (WhatsApp)</a></li><li>Open daily 8am – 5pm</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>&copy; <span id="year">2026</span> Golden Dough Cakes. All rights reserved.</span><span>Made with love &amp; buttercream.</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

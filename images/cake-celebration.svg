@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Celebration cake illustration">
+ <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e8d6"/><stop offset="1" stop-color="#e8cbb0"/></linearGradient></defs>
+ <rect width="600" height="600" fill="url(#b)"/><ellipse cx="300" cy="450" rx="175" ry="25" fill="#a87850" opacity=".16"/>
+ <rect x="135" y="225" width="330" height="220" rx="16" fill="#e8c9a6"/><rect x="135" y="225" width="330" height="46" rx="16" fill="#fffaf0"/>
+ <path d="M135 268 Q170 305 205 268 Q240 305 275 268 Q310 305 345 268 Q380 305 415 268 Q450 305 465 268 L465 295 Q300 262 135 295Z" fill="#fffaf0"/>
+ <rect x="135" y="360" width="330" height="26" fill="#c47f74" opacity=".45"/>
+ <path d="M300 220 C265 160 225 150 210 105 C260 112 292 148 300 190 C308 148 340 112 390 105 C375 150 335 160 300 220Z" fill="#b8863b" opacity=".8"/>
+ <circle cx="300" cy="215" r="16" fill="#fffaf0"/>
+</svg>

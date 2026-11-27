@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Illustration of a decorated cake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5e6cf"/><stop offset="1" stop-color="#e9c9a8"/></linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8ee"/><stop offset="1" stop-color="#efdcc4"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#f3e2c9"/></linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="320" fill="#fff7ea" opacity=".35"/>
+  <ellipse cx="400" cy="705" rx="245" ry="34" fill="#b98d5e" opacity=".18"/>
+  <rect x="190" y="360" width="420" height="315" rx="18" fill="url(#cake)"/>
+  <path d="M190 360 Q400 320 610 360 L610 385 Q400 350 190 385 Z" fill="url(#cream)"/>
+  <path d="M190 375 Q220 415 250 375 Q280 415 310 375 Q340 415 370 375 Q400 415 430 375 Q460 415 490 375 Q520 415 550 375 Q580 415 610 375 L610 405 Q400 370 190 405 Z" fill="#fffaf0"/>
+  <rect x="190" y="555" width="420" height="50" fill="#d9a96c" opacity=".35"/>
+  <path d="M190 645 Q220 685 250 645 Q280 685 310 645 Q340 685 370 645 Q400 685 430 645 Q460 685 490 645 Q520 685 550 645 Q580 685 610 645 L610 675 Q400 640 190 675 Z" fill="#fffaf0"/>
+  <path d="M400 355 C360 290 320 280 305 235 C355 240 390 275 400 320 C410 275 445 240 495 235 C480 280 440 290 400 355 Z" fill="#c47f74" opacity=".85"/>
+  <circle cx="400" cy="345" r="16" fill="#b8863b"/>
+  <circle cx="325" cy="325" r="11" fill="#c47f74"/><circle cx="475" cy="325" r="11" fill="#c47f74"/>
+  <path d="M400 675 L400 710 M385 710 Q400 725 415 710" stroke="#b8863b" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

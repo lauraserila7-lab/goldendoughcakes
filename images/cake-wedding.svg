@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Wedding cake illustration">
+ <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ede1"/><stop offset="1" stop-color="#e7d3bb"/></linearGradient></defs>
+ <rect width="600" height="600" fill="url(#b)"/><ellipse cx="300" cy="460" rx="180" ry="24" fill="#a87850" opacity=".14"/>
+ <rect x="140" y="340" width="320" height="115" rx="12" fill="#fffaf0"/><rect x="180" y="240" width="240" height="100" rx="12" fill="#fffaf0"/><rect x="225" y="160" width="150" height="80" rx="12" fill="#fffaf0"/>
+ <path d="M140 340 Q175 372 210 340 Q245 372 280 340 Q315 372 350 340 Q385 372 420 340 Q445 372 460 340 L460 365 Q300 330 140 365Z" fill="#f0e2cf"/>
+ <path d="M180 240 Q210 268 240 240 Q270 268 300 240 Q330 268 360 240 Q390 268 420 240 L420 265 Q300 235 180 265Z" fill="#f0e2cf"/>
+ <circle cx="300" cy="150" r="12" fill="#c47f74"/><circle cx="270" cy="160" r="9" fill="#b8863b"/><circle cx="330" cy="160" r="9" fill="#b8863b"/>
+</svg>
