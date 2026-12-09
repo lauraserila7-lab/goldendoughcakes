@@ -103,6 +103,25 @@ if (!document.querySelector('.whatsapp-fab')) {
   document.body.appendChild(fab);
 }
 
+const reviewForm = document.getElementById('review-form');
+if (reviewForm) {
+  reviewForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(reviewForm);
+    const lines = [
+      'Hello Golden Dough Cakes, I would like to leave a review:',
+      '',
+      `Name: ${data.get('name')}`,
+      `Rating: ${data.get('rating')}/5`,
+    ];
+    if (data.get('cake')) lines.push(`Ordered: ${data.get('cake')}`);
+    lines.push(`Review: ${data.get('review')}`);
+    const status = document.getElementById('review-status');
+    status.textContent = 'Opening WhatsApp with your review. Please press send to complete it.';
+    window.open(`https://wa.me/254713031771?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
+  });
+}
+
 const lightboxImages = Array.from(document.querySelectorAll('.flavor-img img, .gallery-item img, .photo-strip img, .feature-media img'));
 if (lightboxImages.length) {
   const overlay = document.createElement('div');
